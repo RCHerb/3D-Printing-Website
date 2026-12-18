@@ -8,10 +8,10 @@
 <title>Custom 3D Printing Services in Savannah GA | Herbert's 3D Printing Solution</title>
 
 <!-- SEO DESCRIPTION -->
-<meta name="description" content="Herbert's 3D Printing Solution provides custom 3D printing, STL file printing, prototypes, replacement parts, CAD assistance, and custom metal and nylon printing quotes in Savannah, GA. SCAD students and Savannah-area creators are welcome.">
+<meta name="description" content="Herbert's 3D Printing Solution provides custom 3D printing, STL file printing, prototypes, replacement parts, CAD assistance, personalized full-color 3D gifts, and custom metal and nylon printing quotes in Savannah, GA. SCAD students and Savannah-area creators are welcome.">
 
 <!-- SEO KEYWORDS -->
-<meta name="keywords" content="3D printing Savannah GA, metal 3D printing Savannah, nylon SLS printing, STL repair Savannah, 3D scanning Savannah, custom 3D printing Savannah, SCAD 3D printing, student 3D printing Savannah, STL printing Savannah, prototype printing Savannah, CAD design Savannah, replacement parts 3D printing, local 3D printing service, Herbert's 3D Printing Solution">
+<meta name="keywords" content="3D printing Savannah GA, metal 3D printing Savannah, nylon SLS printing, STL repair Savannah, 3D scanning Savannah, custom 3D printing Savannah, SCAD 3D printing, student 3D printing Savannah, STL printing Savannah, prototype printing Savannah, CAD design Savannah, replacement parts 3D printing, personalized 3D figurines Savannah, custom photo ornaments, pet memorial keepsakes, local 3D printing service, Herbert's 3D Printing Solution">
 
 <meta name="author" content="Herbert's 3D Printing Solution">
 <meta name="robots" content="index, follow">
@@ -90,6 +90,9 @@ text-align:center
 }
 
 nav a{
+display:inline-block;
+line-height:1.5;
+padding:4px 0;
 color:white;
 margin:0 15px;
 text-decoration:none;
@@ -185,6 +188,22 @@ border-radius:10px;
 text-align:center
 }
 
+/* Personalized 3D gifts storefront link */
+.gift-promo{padding-top:12px;padding-bottom:38px}
+.gift-promo-inner{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:34px;background:#f8f5ee;border:1px solid #dedfd9;border-radius:14px;padding:30px;overflow:hidden}
+.gift-promo h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(32px,4vw,48px);line-height:1.1;letter-spacing:-.025em;color:#15253b;margin:8px 0 14px}
+.gift-promo .gift-eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#0c605e;margin:0}
+.gift-promo p{line-height:1.5;color:#37475a}
+.gift-promo .gift-btn{display:inline-block;background:#0c605e;color:white;font-weight:700;text-decoration:none;border-radius:6px;padding:13px 20px;margin-top:5px}
+.gift-promo .gift-btn:hover{background:#094b49}
+.gift-promo-images{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gift-promo-images figure{margin:0;overflow:hidden;border-radius:9px;background:#dce0de;position:relative}
+.gift-promo-images img{display:block;width:100%;height:290px;object-fit:cover;object-position:center 58%}
+.gift-promo-images figure:nth-child(2) img{object-fit:contain;object-position:center;background:#e4e2dc}
+.gift-promo-images figcaption{font-size:11px;position:absolute;bottom:0;left:0;right:0;background:rgba(21,37,59,.88);color:#fff;padding:7px}
+nav .gift-nav{background:#0c605e;border-radius:5px;padding:7px 12px}
+input,select,textarea{box-sizing:border-box}
+@media(max-width:700px){.gift-promo-inner{grid-template-columns:1fr;padding:20px;gap:20px}.gift-promo-images img{height:220px}nav a{margin:0 8px;font-size:14px}}
 /* CALL BUTTON */
 .call-btn{
 position:fixed;
@@ -243,6 +262,7 @@ class="logo">
 
 <nav>
 
+<a class="gift-nav" href="personalized-gifts.html">Personalized 3D Gifts</a>
 <a href="#services">Services</a>
  <a href="#specialty">Metal &amp; Nylon</a>
  <a href="#scanning">Scanning &amp; STL Repair</a>
@@ -268,6 +288,15 @@ Custom 3D Printing Services in Savannah, Georgia
 Professional custom 3D printing, CAD design, rapid prototyping, and replacement part manufacturing for customers in Savannah, Pooler, Richmond Hill, and surrounding Georgia areas.
 </p>
 
+</section>
+
+<section class="gift-promo" aria-labelledby="gift-promo-title">
+<div class="gift-promo-inner">
+<div><p class="gift-eyebrow">Personalized full-color 3D gifts</p><h2 id="gift-promo-title">Make your memories something you can hold.</h2>
+<p>Custom figurines, personalized ornaments, refrigerator magnets and pet keepsakes, designed from your favorite photos. Explore the collection and request an individual quote.</p>
+<a class="gift-btn" href="personalized-gifts.html">Explore Personalized 3D Gifts →</a></div>
+<div class="gift-promo-images"><figure><img src="images/personalized-gifts/family-holiday.webp" alt="Finished personalized family photo ornament" loading="lazy"><figcaption>Family photo ornament</figcaption></figure><figure><img src="images/personalized-gifts/received-figurine-front.webp" alt="Actual delivered 15 cm full-color personalized figurine" loading="lazy"><figcaption>Actual 15 cm custom figurine</figcaption></figure></div>
+</div>
 </section>
 
 <section id="services">
@@ -357,7 +386,7 @@ Professional custom 3D printing, CAD design, rapid prototyping, and replacement 
 <section id="quote">
 
 <h2>Quick Price Estimator — Standard Plastic Printing</h2>
-<p><strong>Rough estimate only:</strong> This estimator applies only to basic desktop plastic printing. Final pricing depends on the model, dimensions, material usage, print time, supports, complexity, finishing, and any CAD/design work required. Metal, SLS nylon, scanning, and STL repair require individual quotes.</p>
+<p><strong>Rough estimate only:</strong> This estimator applies only to basic desktop plastic printing. Final pricing depends on the model, dimensions, material usage, print time, supports, complexity, finishing, and any CAD/design work required. Metal, SLS nylon, scanning, STL repair, and personalized full-color gifts require individual quotes. <a href="personalized-gifts.html#gift-quote">Request a personalized gift quote here.</a></p>
 
 <form onsubmit="event.preventDefault();estimatePrice();">
 
@@ -397,6 +426,7 @@ Estimated Starting Price: <span id="priceResult">$0</span>
 <section id="project-request">
 <h2>Submit Your Project for a Quote</h2>
 <p>Describe your project below. We respond within 24 hours.</p>
+<p>Looking for a figurine, ornament, magnet or pet keepsake? <a href="personalized-gifts.html#gift-quote">Use our personalized gift quote form.</a></p>
 
 <form action="https://formspree.io/f/mqewvpzb" method="post">
 
@@ -549,6 +579,7 @@ Custom 3D printed replacement clips, brackets, mounts, knobs, handles, and hard-
 <p>
 
 <a href="index.html" style="color:white;">Home</a> |
+<a href="personalized-gifts.html" style="color:white;">Personalized 3D Gifts</a> |
 
 <a href="3d-printing-services-savannah.html" style="color:white;">
 3D Services
