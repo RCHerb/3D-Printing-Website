@@ -3,7 +3,7 @@
 
   <url>
     <loc>https://herberts3dprintingsolution.com/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>1.00</priority>
   </url>
 
@@ -47,5 +47,11 @@
   <lastmod>2026-10-22</lastmod>
   <priority>0.90</priority>
 </url>
+
+  <url>
+    <loc>https://herberts3dprintingsolution.com/personalized-gifts.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.90</priority>
+  </url>
 
 </urlset>
